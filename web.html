@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Style</title>
+<style>
+body{margin:0;font-family:Arial;background:#0f0f0f;color:white}
+header{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:#202020;position:sticky;top:0}
+.logo{font-size:22px;font-weight:bold;color:red}
+.search{width:50%;padding:8px;border-radius:20px;border:none;background:#121212;color:white}
+.container{display:flex}
+.sidebar{width:200px;background:#121212;height:100vh;padding:10px}
+.sidebar div{padding:12px;border-radius:10px;margin:5px 0;cursor:pointer}
+.sidebar div:hover{background:#272727}
+.main{flex:1;padding:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px}
+.card{background:#181818;border-radius:12px;overflow:hidden;cursor:pointer}
+.card img{width:100%}
+.card .info{padding:10px;font-size:14px}
+.shorts-title{margin:25px 0 10px 0;font-size:20px}
+.shorts{display:flex;gap:12px;overflow-x:auto}
+.short{min-width:160px;background:#181818;border-radius:12px;overflow:hidden}
+.short video{width:100%;height:280px;object-fit:cover}
+.short p{padding:8px;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">YouTube</div>
+<input class="search" placeholder="Search">
+<div>🔔 👤</div>
+</header>
+<div class="container">
+<div class="sidebar">
+<div>🏠 Home</div>
+<div>🔥 Trending</div>
+<div>🎮 Gaming</div>
+<div>🎵 Music</div>
+<div>📺 Subscriptions</div>
+</div>
+<div class="main">
+<div class="grid">
+<div class="card"><img src="https://picsum.photos/400/230?1"><div class="info">Gaming Video 1</div></div>
+<div class="card"><img src="https://picsum.photos/400/230?2"><div class="info">Gaming Video 2</div></div>
+<div class="card"><img src="https://picsum.photos/400/230?3"><div class="info">Gaming Video 3</div></div>
+<div class="card"><img src="https://picsum.photos/400/230?4"><div class="info">Gaming Video 4</div></div>
+<div class="card"><img src="https://picsum.photos/400/230?5"><div class="info">Gaming Video 5</div></div>
+<div class="card"><img src="https://picsum.photos/400/230?6"><div class="info">Gaming Video 6</div></div>
+<div class="card"><img src="https://picsum.photos/400/230?7"><div class="info">Gaming Video 7</div></div>
+</div>
+<div class="shorts-title">Shorts</div>
+<div class="shorts">
+<div class="short"><video src="https://www.w3schools.com/html/mov_bbb.mp4" autoplay muted loop></video><p>Short Game 1</p></div>
+<div class="short"><video src="https://www.w3schools.com/html/movie.mp4" autoplay muted loop></video><p>Short Game 2</p></div>
+<div class="short"><video src="https://www.w3schools.com/html/mov_bbb.mp4" autoplay muted loop></video><p>Short Game 3</p></div>
+<div class="short"><video src="https://www.w3schools.com/html/movie.mp4" autoplay muted loop></video><p>Short Game 4</p></div>
+<div class="short"><video src="https://www.w3schools.com/html/mov_bbb.mp4" autoplay muted loop></video><p>Short Game 5</p></div>
+</div>
+</div>
+</div>
+</body>
+</html>

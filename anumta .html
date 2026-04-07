@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fashion Beauty Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#111;
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* SLIDER */
+.slider{
+    width:100%;
+    height:250px;
+    overflow:hidden;
+    position:relative;
+}
+
+.slides{
+    display:flex;
+    width:300%;
+    animation:slide 9s infinite;
+}
+
+.slides img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+@keyframes slide{
+    0%{margin-left:0%;}
+    33%{margin-left:-100%;}
+    66%{margin-left:-200%;}
+    100%{margin-left:0%;}
+}
+
+/* CATEGORY */
+.categories{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:30px 0;
+}
+
+.cat{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    cursor:pointer;
+    text-align:center;
+    transition:0.3s;
+}
+
+.cat:hover{
+    transform:scale(1.05);
+}
+
+.cat img{
+    width:80px;
+}
+
+/* PRODUCTS */
+.products{
+    display:none;
+    padding:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:10px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.price{
+    color:#e91e63;
+    font-weight:bold;
+}
+
+.card button{
+    background:#e91e63;
+    color:white;
+    border:none;
+    padding:8px;
+    width:100%;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#c2185b;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">🛍️ Fashion Beauty App</div>
+
+<!-- SLIDER -->
+<div class="slider">
+    <div class="slides">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+    </div>
+</div>
+
+<!-- CATEGORIES -->
+<div class="categories">
+    <div class="cat" onclick="showDress()">
+        <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png">
+        <p>Dress</p>
+    </div>
+
+    <div class="cat" onclick="showLipstick()">
+        <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png">
+        <p>Lipstick</p>
+    </div>
+</div>
+
+<!-- DRESS PRODUCTS -->
+<div class="products" id="dressSection">
+    <h2>👗 Dress Collection</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1520974735194-3f6f8b8f2b6e">
+            <h4>Party Dress</h4>
+            <p class="price">Rs. 4500</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+            <h4>Casual Dress</h4>
+            <p class="price">Rs. 3200</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<!-- LIPSTICK PRODUCTS -->
+<div class="products" id="lipstickSection">
+    <h2>💄 Lipstick Variety</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa">
+            <h4>MAC Matte Red</h4>
+            <p class="price">Rs. 2500</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1617421753170-46511a8d73fc">
+            <h4>Maybelline Nude</h4>
+            <p class="price">Rs. 1200</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600180758895-8b86a86d6d23">
+            <h4>Huda Beauty Pink</h4>
+            <p class="price">Rs. 3200</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<script>
+function showDress(){
+    document.getElementById("dressSection").style.display="block";
+    document.getElementById("lipstickSection").style.display="none";
+}
+
+function showLipstick(){
+    document.getElementById("lipstickSection").style.display="block";
+    document.getElementById("dressSection").style.display="none";
+}
+</script>
+
+</body>
+</html>
